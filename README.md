@@ -212,6 +212,7 @@ to install on termux.
 [Read the blog post here](https://parzibyte.me/blog/en/2019/04/28/install-apache-php-7-android-termux/)
 - Android as VPS using termux [Read Here](https://dev.to/b3nsh4/android-phone-into-a-vps-hosting-server-hosting-apps-nginx-music-server-and-a-lot-14on)
 - [Mexaroot](https://github.com/boy-offi9-inc/mexaroot) - One authenticated daemon linking Termux, proot distros, and your PC: `exec` / `shell` / `push` / `pull` / `status` / `doctor` over one protocol; sessions survive connection drops with output replay
+- [hachimia](https://github.com/Buddy-Further/hachimia) - Pure-native Android AI coding workspace reusing ~250 official Termux packages without root or proot via exact 10-character prefix relocation (`com.termux` -> `ha.chi.mia`), `seccomp-enosys.c`, and a `targetSdk 36` exec-shim + glibc loader.
 - Termux Dotfiles worth checking out [Click ME!](https://github.com/onlurking/termux)
 
 ### Keyboard Shortcuts
