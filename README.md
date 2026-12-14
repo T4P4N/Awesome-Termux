@@ -214,6 +214,7 @@ to install on termux.
 - [Mexaroot](https://github.com/boy-offi9-inc/mexaroot) - One authenticated daemon linking Termux, proot distros, and your PC: `exec` / `shell` / `push` / `pull` / `status` / `doctor` over one protocol; sessions survive connection drops with output replay
 - [hachimia](https://github.com/Buddy-Further/hachimia) - Pure-native Android AI coding workspace reusing ~250 official Termux packages without root or proot via exact 10-character prefix relocation (`com.termux` -> `ha.chi.mia`), `seccomp-enosys.c`, and a `targetSdk 36` exec-shim + glibc loader.
 - Termux Dotfiles worth checking out [Click ME!](https://github.com/onlurking/termux)
+- [M+62 Tools](https://m62tools.my.id) - Free Termux tutorials with copy-paste commands, plus browser-based developer and crypto utilities.
 
 ### Keyboard Shortcuts
 The following shortcuts are available when using Termux with a hardware (e.g. bluetooth) keyboard and also with [hacker's keyboard](https://f-droid.org/en/packages/org.pocketworkstation.pckeyboard/) on most devices:
