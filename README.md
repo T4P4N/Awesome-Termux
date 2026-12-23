@@ -213,6 +213,8 @@ to install on termux.
 - Android as VPS using termux [Read Here](https://dev.to/b3nsh4/android-phone-into-a-vps-hosting-server-hosting-apps-nginx-music-server-and-a-lot-14on)
 - [Mexaroot](https://github.com/boy-offi9-inc/mexaroot) - One authenticated daemon linking Termux, proot distros, and your PC: `exec` / `shell` / `push` / `pull` / `status` / `doctor` over one protocol; sessions survive connection drops with output replay
 - [hachimia](https://github.com/Buddy-Further/hachimia) - Pure-native Android AI coding workspace reusing ~250 official Termux packages without root or proot via exact 10-character prefix relocation (`com.termux` -> `ha.chi.mia`), `seccomp-enosys.c`, and a `targetSdk 36` exec-shim + glibc loader.
+- [GEMUX](https://github.com/skipday-io/gemux) - Native Braun-inspired Android desktop shell and workspace for Termux with embedded `termux-x11`, PTY terminal, Openbox WM controller, and Binder-IPC file manager with `zcrypt` encryption (no root, no VNC).
+- [Omni-MCP](https://github.com/skipday-io/omni-mcp) - Self-hosted, zero-build TypeScript MCP server with OAuth 2.1 + PKCE and locked-down reverse SSH tunnels connecting Termux, Linux, macOS, and VPS nodes to AI assistants over HTTPS.
 - Termux Dotfiles worth checking out [Click ME!](https://github.com/onlurking/termux)
 
 ### Keyboard Shortcuts
