@@ -218,6 +218,7 @@ to install on termux.
 - [Omni-MCP](https://github.com/skipday-io/omni-mcp) - Self-hosted, zero-build TypeScript MCP server with OAuth 2.1 + PKCE and locked-down reverse SSH tunnels connecting Termux, Linux, macOS, and VPS nodes to AI assistants over HTTPS.
 - Termux Dotfiles worth checking out [Click ME!](https://github.com/onlurking/termux)
 - [M+62 Tools](https://m62tools.my.id) - Free Termux tutorials with copy-paste commands, plus browser-based developer and crypto utilities.
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Rootless Android debloater that is set up from Termux over Wireless debugging, no PC needed. Stops 260+ hidden vendor services in one tap; banking, SMS and system updates keep working.
 
 ### Keyboard Shortcuts
 The following shortcuts are available when using Termux with a hardware (e.g. bluetooth) keyboard and also with [hacker's keyboard](https://f-droid.org/en/packages/org.pocketworkstation.pckeyboard/) on most devices:
