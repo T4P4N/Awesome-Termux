@@ -221,6 +221,7 @@ to install on termux.
 - [Tapopus](https://github.com/jpkbmmm-hue/tapopus) - One script that installs Claude Code in Termux and lets it operate the phone itself over the phone's own wireless debugging: it reads the screen, taps, types and changes settings. No PC, root optional. In English, Hebrew, Russian and Chinese. MIT.
 - [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Rootless Android debloater that is set up from Termux over Wireless debugging, no PC needed. Stops 260+ hidden vendor services in one tap; banking, SMS and system updates keep working.
 - [termux-ghost](https://github.com/stonxmg-lang/termux-ghost) - History autosuggestions for Bash, like `zsh-autosuggestions`, written in C as a Bash loadable builtin. Available in TUR: `pkg install tur-repo && pkg install bash-ghost`.
+- [Ghostty for Android (ghostty-termux)](https://github.com/batuhantrkgl/ghostty-termux-patches) - Side-by-side Termux clone powered by Ghostty's native `libghostty-vt` engine with Kitty graphics & keyboard protocols, live themes, Command Palette, Find, built-in core `Termux:API` IPC shims, opt-in boot runner, home-screen shortcuts widget, and automatic `proot` wrapping for static Linux ELFs.
 
 ### Keyboard Shortcuts
 The following shortcuts are available when using Termux with a hardware (e.g. bluetooth) keyboard and also with [hacker's keyboard](https://f-droid.org/en/packages/org.pocketworkstation.pckeyboard/) on most devices:
